@@ -3,8 +3,6 @@
 
 [cite_start]A software developer with a strong technological foundation and advanced algorithmic and analytical thinking[cite: 2, 6]. [cite_start]Highly adaptable with an exceptionally fast and independent learning curve, sharp comprehension, and the ability to dive deep into complex systems and data with a broad and precise understanding[cite: 7].
 
-[cite_start]Characterized by fast thinking and execution, an excellent memory, and high-level problem-solving capabilities[cite: 8]. [cite_start]Possesses a clear orientation toward backend development, data processing, and logical system design[cite: 9]. [cite_start]Highly motivated with a strong work ethic, personal accountability, perseverance, and the ability to work excellently both independently and as an effective team player[cite: 10].
----
 
 ## 🛠️ Tech Stack & Skills
 
